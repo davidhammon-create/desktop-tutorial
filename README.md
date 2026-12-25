@@ -1,5 +1,10 @@
-# Welcome to GitHub Desktop!
+# KI Leitfaden
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+Interaktives Handbuch: von null zu KI-Profi. Deutsch, Schritt für Schritt, mit Volltextsuche.
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+```bash
+npm install
+npm run dev
+```
+
+Öffne [http://127.0.0.1:3000](http://127.0.0.1:3000). Suche: ⌘K / Strg+K.
